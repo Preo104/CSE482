@@ -1,0 +1,248 @@
+/* about.css */
+* {
+    box-sizing: border-box;
+    font-family: "Fira Sans", serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #222;
+    transition: background 0.3s, color 0.3s;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .navbar {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .navbar-menu a {
+    color: #ddd;
+}
+
+body.dark-mode .about-me {
+    background-color: #1e3a3d;
+}
+
+body.dark-mode .card {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode .card-title h2 {
+    background-color: #444;
+}
+
+body.dark-mode .skill-bar {
+    background-color: #555;
+}
+
+body.dark-mode .footer {
+    background-color: #1a1a1a;
+    color: #aaa;
+}
+
+.toggle-theme {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 0.5rem 1.2rem;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 1000;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .toggle-theme {
+    background-color: #666;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #822d2d;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+.navbar h1 {
+    margin: 0;
+    padding: 0.5rem 0;
+    color: #fff;
+    font-size: 1.8rem;
+}
+
+.navbar-menu {
+    margin-top: 0.5rem;
+}
+
+.navbar-menu a {
+    color: #f0e6e6;
+    font-size: 1.1rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.navbar-menu a:hover {
+    background-color: #b35757;
+    text-decoration: underline;
+}
+
+/* About Me */
+.about-me {
+    background-color: #39a4ac;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    margin: 2rem 1.5rem;
+}
+
+.aboutme-image {
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+.aboutme-image img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.aboutme-desc {
+    flex: 2 1 300px;
+}
+
+.aboutme-desc h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: "Satisfy", serif;
+}
+
+.aboutme-desc p {
+    margin: 0.5rem 0;
+    line-height: 1.6;
+}
+
+/* Education section */
+.education {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0 1.5rem 2rem;
+}
+
+.card {
+    background-color: #a39e9e;
+    border-radius: 20px;
+    padding: 2rem;
+    transition: 0.3s;
+    width: 350px;
+    min-height: 350px;
+    flex: 1 1 300px;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px 5px rgba(0, 0, 0, 0.2);
+}
+
+.card-title h2 {
+    background-color: #616161;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.card-desc {
+    padding-top: 1rem;
+}
+
+.card-desc ol,
+.card-desc ul {
+    padding-left: 1.5rem;
+}
+
+.card-desc li {
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+/* Skill bars */
+.skill-bar {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+    margin-top: 4px;
+}
+
+.skill-fill {
+    height: 100%;
+    background-color: #39a4ac;
+    border-radius: 10px;
+    transition: width 1s;
+}
+
+ul li {
+    list-style: none;
+}
+
+/* Footer */
+.footer {
+    background-color: #822d2d;
+    color: #f0e6e6;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-me {
+        flex-direction: column;
+        text-align: center;
+        margin: 1rem;
+    }
+
+    .aboutme-desc {
+        text-align: center;
+    }
+
+    .navbar h1 {
+        font-size: 1.4rem;
+    }
+
+    .navbar-menu a {
+        font-size: 1rem;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
