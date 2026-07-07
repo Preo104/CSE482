@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.header {
+    background: #1e2a3a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+}
+
+.header h1 span {
+    color: #f1c40f;
+}
+
+.header h1 i {
+    color: white;
+    margin-right: 8px;
+}
+
+.nav {
+    margin-top: 8px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 14px;
+    background: #2c3e50;
+    margin: 0 3px;
+    border-radius: 4px;
+}
+
+.nav a:hover {
+    background: #f1c40f;
+    color: #1e2a3a;
+}
+
+.nav a.active {
+    background: #f1c40f;
+    color: #1e2a3a;
+    font-weight: bold;
+}
+
+.hero {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 10px 0 18px;
+}
+
+.btn {
+    background: #f1c40f;
+    color: #1e2a3a;
+    padding: 10px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #d4ac0d;
+}
+
+.places {
+    max-width: 700px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.places h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    overflow: hidden;
+}
+
+.card {
+    float: left;
+    width: 46%;
+    margin: 2%;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card a {
+    text-decoration: none;
+    color: #222;
+    display: block;
+}
+
+.card h3 {
+    padding: 8px 0 0 0;
+}
+
+.card p {
+    padding: 0 0 12px 0;
+    color: #555;
+}
+
+.footer {
+    clear: both;
+    background: #1e2a3a;
+    color: #ddd;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 4px 0;
+}
+
+.footer i {
+    width: 22px;
+    color: #f1c40f;
+}
+
+.social a {
+    color: #ddd;
+    font-size: 28px;
+    margin: 0 8px;
+}
+
+.social a:hover {
+    color: #f1c40f;
+}
